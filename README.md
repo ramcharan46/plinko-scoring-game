@@ -1,4 +1,4 @@
-# Plinko Scoring Game
+# Plinko Scoring Game — PRO-C33
 
 Click where you want a ball to enter the top of the board. Matter.js simulates collisions with the pegs. Landing in a lower lane awards that lane’s point value.
 
